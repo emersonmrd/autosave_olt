@@ -1,2 +1,2 @@
 # autosave_olt
-Script criado pra coleta OLTs sem autosave.
+Script criado para coletar OLTs sem autosave.
